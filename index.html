@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Мой сайт</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f3f5f9;
+      color: #222;
+    }
+    header {
+      padding: 28px 20px;
+      background: #263b63;
+      color: white;
+      text-align: center;
+    }
+    main {
+      max-width: 760px;
+      margin: 40px auto;
+      padding: 28px;
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 18px #00000012;
+    }
+    button {
+      padding: 10px 18px;
+      border: 0;
+      border-radius: 6px;
+      background: #263b63;
+      color: white;
+      cursor: pointer;
+    }
+    button:hover { background: #38558b; }
+    #message { margin-top: 16px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Мой сайт</h1>
+    <p></p>
+  </header>
+
+  <main>
+  </main>
+
+  <script>
+    document.getElementById("helloButton").addEventListener("click", function () {
+      document.getElementById("message").textContent = "JavaScript работает!";
+    });
+  </script>
+</body>
+</html>
